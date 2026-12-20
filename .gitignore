@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production builds
+dist/
+build/
+client/dist/
+server/dist/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+!client/.env.example
+!server/.env.example
+
+# Local uploads (if using disk storage during development)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Logs & debugging
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Coverage & test output
+coverage/
+.nyc_output/
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/
+
+# Private personal learning notes (NEVER commit to Git)
+private-notes/
