@@ -10,8 +10,8 @@ if (Number.isNaN(parsedPort) || parsedPort <= 0 || parsedPort > 65535) {
   throw new Error(`Invalid PORT environment variable: "${rawPort}"`);
 }
 
-export const env = {
+export const env = Object.freeze({
   port: parsedPort,
   nodeEnv: process.env.NODE_ENV?.trim() || 'development',
   clientUrl: process.env.CLIENT_URL?.trim() || 'http://localhost:5173',
-} as const;
+});

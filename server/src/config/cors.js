@@ -1,5 +1,4 @@
-import type { CorsOptions } from 'cors';
-import { env } from './env';
+import { env } from './env.js';
 
 /**
  * Allows browser requests from the configured frontend origin only.
@@ -11,7 +10,7 @@ const allowedOrigins = env.clientUrl
   .map((origin) => origin.trim())
   .filter(Boolean);
 
-export const corsOptions: CorsOptions = {
+export const corsOptions = {
   origin: (origin, callback) => {
     if (!origin || allowedOrigins.includes(origin)) {
       callback(null, true);

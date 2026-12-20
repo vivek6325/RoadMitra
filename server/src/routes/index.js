@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import healthRouter from './health.routes';
+import healthRouter from './health.routes.js';
 
 const apiRouter = Router();
 

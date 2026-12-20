@@ -1,16 +1,16 @@
 import cors from 'cors';
-import express, { type Application } from 'express';
-import { corsOptions } from './config/cors';
-import { errorHandler } from './middleware/errorHandler';
-import { notFoundHandler } from './middleware/notFound';
-import apiRouter from './routes';
+import express from 'express';
+import { corsOptions } from './config/cors.js';
+import { errorHandler } from './middleware/errorHandler.js';
+import { notFoundHandler } from './middleware/notFound.js';
+import apiRouter from './routes/index.js';
 
 /**
  * Builds and configures the Express application instance.
- * Kept separate from server.ts so automated tests can import the app
+ * Kept separate from server.js so automated tests can import the app
  * without starting a listening network port.
  */
-export function createApp(): Application {
+export function createApp() {
   const app = express();
 
   app.use(cors(corsOptions));

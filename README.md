@@ -1,6 +1,6 @@
 # RoadMitra
 
-**Community-driven road safety and emergency roadside assistance platform** built from scratch using the **MERN Stack** (MongoDB, Express.js, React, Node.js) with TypeScript, Tailwind CSS, JWT authentication, and Socket.IO (planned in upcoming phases).
+**Community-driven road safety and emergency roadside assistance platform** built from scratch using the **MERN Stack** (MongoDB, Express.js, React, Node.js) with React + TypeScript on the frontend, Node.js + Express.js (JavaScript ES Modules) on the backend, Tailwind CSS, JWT authentication, and Socket.IO (planned in upcoming phases).
 
 > **Current Stage:** Phase 01 — Project initialization, monorepo scaffolding, responsive visual foundation, and Express health-check integration.
 
@@ -11,7 +11,7 @@
 ```text
 RoadMitra/
 ├── client/          # React 19 + TypeScript + Vite + Tailwind CSS v4 + React Router
-├── server/          # Node.js + Express + TypeScript REST API
+├── server/          # Node.js + Express (JavaScript ES Modules) REST API
 ├── .env.example     # Environment variable placeholders (no secrets)
 ├── .gitignore
 ├── package.json     # Root scripts to run client & server together
@@ -23,7 +23,7 @@ RoadMitra/
 ## Getting Started
 
 ### Prerequisites
-- Node.js 20+ (LTS recommended)
+- Node.js 22+ (LTS recommended; uses built-in `node --watch` for backend dev reload)
 - npm 10+
 
 ### Installation
@@ -64,8 +64,8 @@ npm run dev:client   # Vite React app on http://localhost:5173
 ### Build & Type Check
 
 ```bash
-npm run typecheck    # TypeScript checks for server and client
-npm run build        # Compile server (tsc) and bundle client (vite build)
+npm run typecheck    # TypeScript check for client
+npm run build        # Bundle client for production (server runs directly with Node.js)
 ```
 
 ---

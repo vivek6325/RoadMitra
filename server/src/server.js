@@ -1,5 +1,5 @@
-import app from './app';
-import { env } from './config/env';
+import app from './app.js';
+import { env } from './config/env.js';
 
 const server = app.listen(env.port, () => {
   console.log(
@@ -8,7 +8,7 @@ const server = app.listen(env.port, () => {
 });
 
 // Gracefully close the HTTP server when terminated
-function shutdown(signal: string): void {
+function shutdown(signal) {
   console.log(`[RoadMitra API] Received ${signal}. Shutting down gracefully...`);
   server.close(() => {
     console.log('[RoadMitra API] Server closed.');
